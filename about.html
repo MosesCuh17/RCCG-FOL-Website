@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about the history, mission, and beliefs of the Redeemed Christian Church of God.">
+    <link rel="stylesheet" href="about.css">
+    <script src="about.js" defer></script>
+    <title>About RCCG | RCCG FOL</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Unkempt:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar" aria-label="Main navigation">
+        <a class="brand" id="RCCGFOL" href="index.html">RCCG FOL</a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false"
+            aria-controls="navbar-links" aria-label="Open navigation menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <ul id="navbar-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a class="active" href="about.html" aria-current="page">About</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+
+        <button id="theme-toggle" type="button" aria-label="Switch to light theme">
+            Light theme
+        </button>
+    </nav>
+
+    <main>
+        <header class="about-hero">
+            <p class="eyebrow">About the church</p>
+            <h1>One family of believers,<br>in every nation.</h1>
+            <p>
+                The Redeemed Christian Church of God is a Bible-believing church
+                with a simple aim: to make heaven and take as many people with us.
+            </p>
+        </header>
+
+        <section class="filter-section" aria-labelledby="filter-heading">
+            <h2 id="filter-heading">Explore RCCG</h2>
+            <p>Choose a topic to filter the information below.</p>
+            <div class="filter-buttons" role="group" aria-label="Filter RCCG information">
+                <button class="filter-button active" type="button" data-filter="all"
+                    aria-pressed="true">All</button>
+                <button class="filter-button" type="button" data-filter="history"
+                    aria-pressed="false">History</button>
+                <button class="filter-button" type="button" data-filter="mission"
+                    aria-pressed="false">Mission</button>
+                <button class="filter-button" type="button" data-filter="beliefs"
+                    aria-pressed="false">Beliefs</button>
+            </div>
+        </section>
+
+        <section class="about-grid" aria-live="polite">
+            <article class="about-card" data-category="history">
+                <p class="card-label">History</p>
+                <h2>Born from a vision in 1952</h2>
+                <p>
+                    Pa Josiah Akindayomi began a house fellowship called the Glory
+                    of God Fellowship at 9 Willoughby Street, Lagos. He received a
+                    vision of the name “The Redeemed Christian Church of God” and
+                    was told that the church would go to the ends of the earth.
+                </p>
+                <p>
+                    Pastor Enoch Adejare Adeboye became the church's General
+                    Overseer in 1981. From that point, RCCG experienced a rapid
+                    expansion of parishes in Nigeria and around the world.
+                </p>
+            </article>
+
+            <article class="about-card" data-category="mission">
+                <p class="card-label">Mission</p>
+                <h2>Making heaven and reaching nations</h2>
+                <p>
+                    RCCG's mission is to make heaven, take as many people with it,
+                    and have a member in every family of every nation.
+                </p>
+                <p>
+                    Holiness is the church's lifestyle. Its vision is to plant
+                    churches within easy reach of communities and pursue this
+                    objective until every nation is reached for Jesus Christ.
+                </p>
+            </article>
+
+            <article class="about-card" data-category="beliefs">
+                <p class="card-label">Beliefs</p>
+                <h2>Rooted in the Bible</h2>
+                <p>
+                    RCCG believes the Old and New Testaments are inspired by the
+                    Holy Spirit and are the revealed will of God. The church
+                    teaches the Trinity, the divinity and resurrection of Jesus
+                    Christ, and the work of the Holy Spirit.
+                </p>
+                <p>
+                    The church also emphasizes repentance, new birth, holiness,
+                    water baptism, prayer, and living according to God's Word.
+                </p>
+            </article>
+
+            <article class="about-card wide-card" data-category="mission">
+                <p class="card-label">Today</p>
+                <h2>A worldwide church with a local welcome</h2>
+                <p>
+                    RCCG describes itself as a worldwide family of believers,
+                    with parishes in many countries and a shared commitment to
+                    worship, prayer, service, and spiritual growth.
+                </p>
+                <a class="source-link" href="https://www.rccg.org/" target="_blank"
+                    rel="noopener noreferrer">Read more on the official RCCG website</a>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>RCCG Fountain of Life</p>
+        <p>Information sourced from the official RCCG website.</p>
+    </footer>
+</body>
+</html>
