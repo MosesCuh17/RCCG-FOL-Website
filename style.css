@@ -75,8 +75,13 @@ body{
 }
 
 .navbar a:hover::after,
-.navbar a:focus-visible::after{
+.navbar a:focus-visible::after,
+.navbar a.active::after{
     transform: scaleX(1);
+}
+
+.navbar a.active{
+    font-weight: 700;
 }
 
 
