@@ -1,0 +1,45 @@
+const root = document.documentElement;
+const themeToggle = document.querySelector("#theme-toggle");
+const systemTheme = window.matchMedia("(prefers-color-scheme: light)");
+
+function getSavedTheme() {
+    try {
+        return localStorage.getItem("theme");
+    } catch (error) {
+        console.warn("Theme preference could not be read.", error);
+        return null;
+    }
+}
+
+function saveTheme(theme) {
+    try {
+        localStorage.setItem("theme", theme);
+    } catch (error) {
+        console.warn("Theme preference could not be saved.", error);
+    }
+}
+
+function applyTheme(theme) {
+    root.dataset.theme = theme;
+    const nextTheme = theme === "dark" ? "light" : "dark";
+    themeToggle.textContent = `${nextTheme[0].toUpperCase()}${nextTheme.slice(1)} theme`;
+    themeToggle.setAttribute("aria-label", `Switch to ${nextTheme} theme`);
+    themeToggle.setAttribute("aria-pressed", String(theme === "dark"));
+}
+
+const savedTheme = getSavedTheme();
+applyTheme(savedTheme === "light" || savedTheme === "dark"
+    ? savedTheme
+    : systemTheme.matches ? "light" : "dark");
+
+themeToggle.addEventListener("click", () => {
+    const nextTheme = root.dataset.theme === "dark" ? "light" : "dark";
+    applyTheme(nextTheme);
+    saveTheme(nextTheme);
+});
+
+systemTheme.addEventListener("change", (event) => {
+    if (!getSavedTheme()) {
+        applyTheme(event.matches ? "light" : "dark");
+    }
+});

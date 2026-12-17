@@ -1,16 +1,39 @@
 
-    :root {
+:root {
     --bg: #08111f;
     --primary: #06b6d4;
     --accent: #38bdf8;
     --text: #e2e8f0;
+    --nav-text: #e2e8f0;
+    --surface: #38bdf8;
+    --surface-alt: rgba(28, 227, 168, 0.1);
+    --button-bg: #e2e8f0;
+    --button-text: #08111f;
+    --border: #e2e8f0;
+    color-scheme: dark;
+}
+
+html[data-theme="light"] {
+    --bg: #f8fafc;
+    --primary: #0ea5e9;
+    --accent: #0284c7;
+    --text: #0f172a;
+    --nav-text: #ffffff;
+    --surface: #bae6fd;
+    --surface-alt: rgba(14, 165, 233, 0.12);
+    --button-bg: #0f172a;
+    --button-text: #ffffff;
+    --border: #0f172a;
+    color-scheme: light;
 }
 
 body{
     font-family:"Poppins";
     background-color: var(--bg);
+    color: var(--text);
     margin: 0;
     height: 1000vh;
+    transition: background-color 250ms ease, color 250ms ease;
 }
 
 .navbar{
@@ -21,6 +44,7 @@ body{
     border: 1px, var(--accent);
     border-bottom-left-radius: 20px;
     border-bottom-right-radius: 20px;
+    transition: background-color 250ms ease;
 }
 
 .navbar ul{
@@ -33,7 +57,7 @@ body{
     text-decoration: none;
     position: relative;
     margin-left: 30px;
-    color: #e2e8f0;
+    color: var(--nav-text);
     font-weight: bolder;
 }
 
@@ -59,11 +83,31 @@ body{
 #RCCGFOL{
     font-size: 25px;
     font-weight: bolder;
-    color: #e2e8f0;
-    background-color: #059fba;
+    color: var(--nav-text);
+    background-color: var(--accent);
     padding: 20px 20px 20px 20px;
     border: 1px;
     border-radius: 70px;
+}
+
+#theme-toggle {
+    align-self: center;
+    padding: 10px 16px;
+    border: 1px solid var(--nav-text);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--nav-text);
+    font-family: "Poppins";
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 250ms ease, color 250ms ease,
+        border-color 250ms ease;
+}
+
+#theme-toggle:hover,
+#theme-toggle:focus-visible {
+    background: var(--nav-text);
+    color: var(--primary);
 }
 
 .intro{
@@ -72,13 +116,14 @@ body{
   font-style: normal;
   font-size: large;
   display: flex;
-   color: #e2e8f0;
+   color: var(--text);
     width: 40%;
-    margin-left: 30%;
-    background-color: #38bdf8;
-    padding: 20px 20px 20px 20px;
+    margin-left: 25%;
+    background-color: var(--surface);
     border: 1px;
     border-radius: 10px;
+    padding: 20px 60px 20px 90px;
+    transition: background-color 250ms ease, color 250ms ease;
 }
 
 #RCCG1{
@@ -87,5 +132,106 @@ body{
     border-radius: 20%;
     justify-content: space-around;
     align-items: center;
+    justify-content: center;
+}
+
+#RCCG2{
+    height: 500px;
+    border: 1px;
+    border-radius: 20%;
+    justify-content: space-around;
+    align-items: center;
+    justify-content: center;
+    margin-top: 95px;
+}
+
+#RCCG3{
+    height: 500px;
+    border: 1px;
+    border-radius: 20%;
+    justify-content: space-around;
+    align-items: center;
     justify-content: centers;
+}
+
+.images{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+#mainp{
+    color: var(--text);
+    display: flex;
+    width: 50%;
+    text-align: center;
+    margin-left: 25%;
+    background-color: var(--surface-alt);
+    padding: 60px 20px 20px 20px;
+    border: 1px solid var(--border);
+    border-radius: 50px;
+    margin-top: 100px;
+    height: 110px;
+    transition: background-color 250ms ease, color 250ms ease,
+        border-color 250ms ease;
+}
+
+.link1{
+    display: flex;
+    align-items: center;
+    padding-top: 40px;
+    position: relative;
+    left: 200px;
+}
+
+#BeAMem{
+    width: 40%;
+    border: 1px, solid;
+    border-radius: 40px;
+}
+
+.btn1{
+    position: relative;
+    left: 40px;
+    padding: 20px;
+    font-family: "Poppins";
+    border: 1px solid;
+    border-radius: 999px;
+    background: var(--button-bg);
+    color: var(--button-text);
+    transition: background-color 250ms ease, color 250ms ease,
+        border-color 250ms ease;
+}
+
+.link2{
+    display: flex;
+    align-items: center;
+    position: relative;
+    left: 500px;
+}
+
+
+.btn2{
+    padding: 20px;
+    font-family: "Poppins";
+    border: 1px solid;
+    border-radius: 999px;
+    background: var(--button-bg);
+    color: var(--button-text);
+    transition: background-color 250ms ease, color 250ms ease,
+        border-color 250ms ease;
+    position: relative;
+    right: 40px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body,
+    .navbar,
+    .intro,
+    #mainp,
+    #theme-toggle,
+    .btn1,
+    .btn2 {
+        transition: none;
+    }
 }
