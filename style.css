@@ -28,7 +28,7 @@ html[data-theme="light"] {
 }
 
 body{
-    font-family:"Poppins";
+    font-family: "Poppins", sans-serif;
     background-color: var(--bg);
     color: var(--text);
     margin: 0;
@@ -116,19 +116,37 @@ body{
 }
 
 .intro{
-  font-family: "Unkempt";
-  font-weight: 700;
-  font-style: normal;
-  font-size: large;
-  display: flex;
-   color: var(--text);
-    width: 40%;
-    margin-left: 25%;
+    width: min(1100px, 90%);
+    margin: 70px auto 55px;
+    padding: clamp(35px, 6vw, 70px);
     background-color: var(--surface);
-    border: 1px;
-    border-radius: 10px;
-    padding: 20px 60px 20px 90px;
+    color: #08111f;
+    border-radius: 20px;
+    font-family: "Poppins", sans-serif;
+    text-align: center;
     transition: background-color 250ms ease, color 250ms ease;
+}
+
+.intro .eyebrow {
+    margin: 0 0 10px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.intro h1 {
+    margin: 0;
+    font-family: "Unkempt", cursive;
+    font-size: clamp(2.2rem, 6vw, 4.8rem);
+    line-height: 1.05;
+}
+
+.intro > p:last-child {
+    max-width: 720px;
+    margin: 25px auto 0;
+    font-size: clamp(1rem, 2vw, 1.15rem);
+    line-height: 1.75;
 }
 
 #RCCG1{
