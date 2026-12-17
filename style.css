@@ -32,7 +32,6 @@ body{
     background-color: var(--bg);
     color: var(--text);
     margin: 0;
-    height: 1000vh;
     transition: background-color 250ms ease, color 250ms ease;
 }
 
