@@ -43,3 +43,23 @@ systemTheme.addEventListener("change", (event) => {
         applyTheme(event.matches ? "light" : "dark");
     }
 });
+
+const menuToggle = document.querySelector(".menu-toggle");
+const navbarLinks = document.querySelector("#navbar-links");
+
+menuToggle.addEventListener("click", () => {
+    const menuIsOpen = navbarLinks.classList.toggle("open");
+    menuToggle.setAttribute("aria-expanded", String(menuIsOpen));
+    menuToggle.setAttribute(
+        "aria-label",
+        menuIsOpen ? "Close navigation menu" : "Open navigation menu"
+    );
+});
+
+navbarLinks.addEventListener("click", (event) => {
+    if (event.target.matches("a") && navbarLinks.classList.contains("open")) {
+        navbarLinks.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open navigation menu");
+    }
+});

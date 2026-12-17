@@ -13,9 +13,15 @@
 
 
 <body>
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Main navigation">
         <p id="RCCGFOL">RCCG FOL</p>
-        <ul>
+        <button class="menu-toggle" type="button" aria-expanded="false"
+            aria-controls="navbar-links" aria-label="Open navigation menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <ul id="navbar-links">
             <li><a class="active" href="index.html" aria-current="page">Home</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="#services">Services</a></li>
@@ -58,11 +64,10 @@
 
     <br>
     
-    <div>
-        
     <div class="link1">
         <img id="BeAMem" src="GetToKnow.jpeg" alt="Get To Know Us">
 
         <a href="about.html"><button class="btn1">Get To Know Us!</button></a>
-    </div>  
+    </div>
 </body>
+</html>

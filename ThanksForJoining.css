@@ -6,6 +6,10 @@
 }
 
 
+* {
+    box-sizing: border-box;
+}
+
 body{
     font-family: "Poppins";
     display: flex;
@@ -13,6 +17,7 @@ body{
     align-items: center;
     min-height: 100vh;
     margin: 0;
+    padding: 20px;
     background-color: #08111f;
 }
 
@@ -82,6 +87,7 @@ input{
 
 .text{
     color: #e2e8f0;
-    font-size: 50px;
+    font-size: clamp(2rem, 10vw, 3.125rem);
     font-weight: bolder;
+    text-align: center;
 }

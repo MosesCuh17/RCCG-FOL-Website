@@ -6,6 +6,10 @@
 }
 
 
+* {
+    box-sizing: border-box;
+}
+
 body{
     font-family: "Poppins";
     display: flex;
@@ -13,12 +17,14 @@ body{
     align-items: center;
     min-height: 100vh;
     margin: 0;
+    padding: 20px;
     background-color: #08111f;
 }
 
 .form-container{
     background-color: #06b6d4;
-    padding: 50px 50px 50px 50px;
+    width: min(600px, 100%);
+    padding: clamp(25px, 6vw, 50px);
     border: 1px, solid;
     border-radius: 20px;
     font-size: 20px;
@@ -41,22 +47,14 @@ input{
     font-family: "Poppins";
     background-color: #08111f;
     color: #e2e8f0;
-    width: 350px;
+    width: 100%;
 }
 
-#username{
-    position: relative;
-    left: 135px;
-}
-
-#email{
-    position: relative;
-    left: 50px;
-}
-
-#password{
-    position: relative;
-    left: 10px;
+.input-group {
+    display: grid;
+    grid-template-columns: minmax(120px, auto) minmax(0, 1fr);
+    align-items: center;
+    gap: 15px;
 }
 
 .btn1 {
@@ -77,4 +75,15 @@ input{
 .btn1:focus-visible {
     background: #08111f;
     color: #e2e8f0;
+}
+
+@media (max-width: 500px) {
+    .input-group {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .btn1 {
+        width: 100%;
+    }
 }
